@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "code_cours": "INF101",
+        "nom_cours": "Algorithmique",
+        "description": "Cours fondamental d'algorithmique",
+        "professeur": "Pr KOUMA",
+        "email_prof": "kouma@donbosco.edu",
+        "credits": 4,
+        "semestre": "S1",
+        "niveau": "L3",
+        "filiere": "Informatique"
+    },
+    {
+        "id": 2,
+        "code_cours": "INF102",
+        "nom_cours": "Base de données",
+        "description": "Bases de données SQL/NoSQL",
+        "professeur": "Pr DIARRA",
+        "email_prof": "diarra@donbosco.edu",
+        "credits": 4,
+        "semestre": "S1",
+        "niveau": "L3",
+        "filiere": "Informatique"
+    },
+    {
+        "id": 3,
+        "code_cours": "INF103",
+        "nom_cours": "Mathématiques",
+        "description": "Mathématiques appliquées",
+        "professeur": "Pr DIALLO",
+        "email_prof": "diallo@donbosco.edu",
+        "credits": 4,
+        "semestre": "S1",
+        "niveau": "L3",
+        "filiere": "Informatique"
+    }
+]

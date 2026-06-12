@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "id_cours": 1,
+        "tuteur_nom": "Marie KONÉ",
+        "horaires": "Mercredi 14h-16h",
+        "lieu": "Bibliothèque - Salle B",
+        "places_disponibles": 5,
+        "description": "Aide en algorithmique",
+        "statut": "actif"
+    },
+    {
+        "id": 2,
+        "id_cours": 2,
+        "tuteur_nom": "Ibrahim SOW",
+        "horaires": "Lundi 16h-18h, Jeudi 10h-12h",
+        "lieu": "Labo Info - Salle 203",
+        "places_disponibles": 3,
+        "description": "SQL et optimisation",
+        "statut": "actif"
+    },
+    {
+        "id": 3,
+        "id_cours": 3,
+        "tuteur_nom": "Aminata SOW",
+        "horaires": "Samedi 10h-12h",
+        "lieu": "Bibliothèque - Salle A",
+        "places_disponibles": 5,
+        "description": "Aide en mathématiques",
+        "statut": "actif"
+    }
+]

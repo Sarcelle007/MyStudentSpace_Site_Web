@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "id_etudiant": 1,
+        "id_cours": 1,
+        "annee_universitaire": "2024-2025",
+        "statut": "inscrit"
+    },
+    {
+        "id": 2,
+        "id_etudiant": 1,
+        "id_cours": 2,
+        "annee_universitaire": "2024-2025",
+        "statut": "inscrit"
+    },
+    {
+        "id": 3,
+        "id_etudiant": 1,
+        "id_cours": 3,
+        "annee_universitaire": "2024-2025",
+        "statut": "inscrit"
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "id": 1,
+        "id_etudiant": 1,
+        "id_tutorat": 1,
+        "date_inscription": "2024-11-01T10:30:00.000Z",
+        "statut": "confirme"
+    }
+]

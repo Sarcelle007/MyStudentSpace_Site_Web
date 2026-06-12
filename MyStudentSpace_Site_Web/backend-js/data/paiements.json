@@ -1,0 +1,35 @@
+[
+    {
+        "id": 1,
+        "id_etudiant": 1,
+        "type_frais": "Frais d'inscription",
+        "montant_du": 150000,
+        "montant_paye": 150000,
+        "echeance": "2024-10-31",
+        "statut": "paye",
+        "dernier_fichier": null,
+        "date_mise_a_jour": "2024-10-15T10:30:00.000Z"
+    },
+    {
+        "id": 2,
+        "id_etudiant": 1,
+        "type_frais": "Scolarité S1",
+        "montant_du": 250000,
+        "montant_paye": 200000,
+        "echeance": "2024-11-30",
+        "statut": "partiel",
+        "dernier_fichier": null,
+        "date_mise_a_jour": "2024-11-20T14:00:00.000Z"
+    },
+    {
+        "id": 3,
+        "id_etudiant": 1,
+        "type_frais": "Bibliothèque",
+        "montant_du": 25000,
+        "montant_paye": 0,
+        "echeance": "2024-12-15",
+        "statut": "impaye",
+        "dernier_fichier": null,
+        "date_mise_a_jour": "2024-09-01T08:00:00.000Z"
+    }
+]

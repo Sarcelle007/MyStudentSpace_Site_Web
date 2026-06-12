@@ -1,0 +1,47 @@
+[
+    {
+        "id": 1,
+        "id_cours": 1,
+        "jour_semaine": "Lundi",
+        "heure_debut": "08:00:00",
+        "heure_fin": "10:00:00",
+        "salle": "Amphi A",
+        "type_cours": "CM"
+    },
+    {
+        "id": 2,
+        "id_cours": 1,
+        "jour_semaine": "Mercredi",
+        "heure_debut": "08:00:00",
+        "heure_fin": "10:00:00",
+        "salle": "Salle 101",
+        "type_cours": "TD"
+    },
+    {
+        "id": 3,
+        "id_cours": 2,
+        "jour_semaine": "Lundi",
+        "heure_debut": "10:00:00",
+        "heure_fin": "12:00:00",
+        "salle": "Salle 203",
+        "type_cours": "CM"
+    },
+    {
+        "id": 4,
+        "id_cours": 2,
+        "jour_semaine": "Jeudi",
+        "heure_debut": "14:00:00",
+        "heure_fin": "16:00:00",
+        "salle": "Labo Info",
+        "type_cours": "TP"
+    },
+    {
+        "id": 5,
+        "id_cours": 3,
+        "jour_semaine": "Jeudi",
+        "heure_debut": "08:00:00",
+        "heure_fin": "10:00:00",
+        "salle": "Salle 102",
+        "type_cours": "TD"
+    }
+]

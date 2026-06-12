@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Mes paiements - U.D.B.L</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <div class="mobile-nav-toggle" id="mobileNavToggle">
+        <i class="fas fa-bars"></i>
+    </div>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="logo-sidebar">
+                <i class="fas fa-graduation-cap"></i>
+                <span>U.D.B.L</span>
+            </div>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="dashboard.html" class="nav-item">
+                <i class="fas fa-home"></i>
+                <span>Accueil</span>
+            </a>
+            <a href="cours.html" class="nav-item">
+                <i class="fas fa-book"></i>
+                <span>Mes cours</span>
+            </a>
+            <a href="emploi-du-temps.html" class="nav-item">
+                <i class="fas fa-calendar-alt"></i>
+                <span>Emploi du temps</span>
+            </a>
+            <a href="notes.html" class="nav-item">
+                <i class="fas fa-chart-line"></i>
+                <span>Notes</span>
+            </a>
+            <a href="paiements.html" class="nav-item active">
+                <i class="fas fa-money-bill-wave"></i>
+                <span>Paiements</span>
+            </a>
+            <a href="tutorat.html" class="nav-item">
+                <i class="fas fa-chalkboard-teacher"></i>
+                <span>Tutorat</span>
+            </a>
+            <a href="orientation.html" class="nav-item">
+                <i class="fas fa-compass"></i>
+                <span>Orientation</span>
+            </a>
+            <a href="notifications.html" class="nav-item">
+                <i class="fas fa-bell"></i>
+                <span>Notifications</span>
+                <span class="badge" id="notifBadge">0</span>
+            </a>
+            <a href="profil.html" class="nav-item">
+                <i class="fas fa-user"></i>
+                <span>Profil</span>
+            </a>
+        </nav>
+        <div class="sidebar-footer">
+            <button id="logoutBtn" class="logout-btn">
+                <i class="fas fa-sign-out-alt"></i>
+                <span>Déconnexion</span>
+            </button>
+        </div>
+    </aside>
+
+    <div class="overlay" id="overlay"></div>
+
+    <main class="main-content">
+        <div class="top-bar">
+            <div class="page-title"><h1>Mes paiements</h1><p id="userGreeting" class="greeting">Bonjour, [Étudiant]</p></div>
+            <div class="top-bar-actions">
+                <div class="notification-icon" onclick="location.href='notifications.html'"><i class="fas fa-bell"></i><span class="badge" id="topNotifBadge">0</span></div>
+                <div class="user-info" onclick="location.href='profil.html'"><i class="fas fa-user-circle"></i><span id="userName">Chargement...</span></div>
+            </div>
+        </div>
+
+        <!-- Cartes résumé -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon blue"><i class="fas fa-chart-line"></i></div>
+                <div class="stat-info"><h3 id="totalDu">-- $</h3><p>Total dû</p></div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon green"><i class="fas fa-check-circle"></i></div>
+                <div class="stat-info"><h3 id="totalPaye">-- $</h3><p>Total payé</p></div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon red"><i class="fas fa-exclamation-triangle"></i></div>
+                <div class="stat-info"><h3 id="resteAPayer">-- $</h3><p>Reste à payer</p></div>
+            </div>
+        </div>
+
+        <!-- Filtres -->
+        <div class="filters-bar">
+            <button class="filter-btn active" data-filter="all">Tous</button>
+            <button class="filter-btn" data-filter="impayé">Impayés</button>
+            <button class="filter-btn" data-filter="partiel">Partiels</button>
+            <button class="filter-btn" data-filter="payé">Payés</button>
+        </div>
+
+        <!-- Liste des paiements -->
+        <div id="paiementsList" class="paiements-list">
+            <div class="loading"><div class="loading-spinner"></div><p>Chargement des paiements...</p></div>
+        </div>
+    </main>
+
+    <nav class="bottom-nav" id="bottomNav">
+        <a href="dashboard.html" class="bottom-nav-item"><i class="fas fa-home"></i><span>Accueil</span></a>
+        <a href="cours.html" class="bottom-nav-item"><i class="fas fa-book"></i><span>Cours</span></a>
+        <a href="emploi-du-temps.html" class="bottom-nav-item"><i class="fas fa-calendar"></i><span>EDT</span></a>
+        <a href="notes.html" class="bottom-nav-item"><i class="fas fa-chart-line"></i><span>Notes</span></a>
+        <a href="paiements.html" class="bottom-nav-item active"><i class="fas fa-money-bill"></i><span>Paiements</span></a>
+    </nav>
+
+    <script src="js/api.js"></script>
+    <script src="js/paiements.js"></script>
+</body>
+</html>

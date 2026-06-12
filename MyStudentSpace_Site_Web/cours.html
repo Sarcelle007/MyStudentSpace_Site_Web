@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Mes cours - Don Bosco Hub</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <div class="mobile-nav-toggle" id="mobileNavToggle">
+        <i class="fas fa-bars"></i>
+    </div>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="logo-sidebar">
+                <i class="fas fa-graduation-cap"></i>
+                <span>U.D.B.L</span>
+            </div>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="dashboard.html" class="nav-item"><i class="fas fa-home"></i><span>Accueil</span></a>
+            <a href="cours.html" class="nav-item active"><i class="fas fa-book"></i><span>Mes cours</span></a>
+            <a href="emploi-du-temps.html" class="nav-item"><i class="fas fa-calendar-alt"></i><span>Emploi du temps</span></a>
+            <a href="notes.html" class="nav-item"><i class="fas fa-chart-line"></i><span>Notes</span></a>
+            <a href="paiements.html" class="nav-item"><i class="fas fa-money-bill-wave"></i><span>Paiements</span></a>
+            <a href="tutorat.html" class="nav-item"><i class="fas fa-chalkboard-teacher"></i><span>Tutorat</span></a>
+            <a href="orientation.html" class="nav-item"><i class="fas fa-compass"></i><span>Orientation</span></a>
+            <a href="notifications.html" class="nav-item"><i class="fas fa-bell"></i><span>Notifications</span><span class="badge" id="notifBadge">0</span></a>
+            <a href="profil.html" class="nav-item"><i class="fas fa-user"></i><span>Profil</span></a>
+        </nav>
+        <div class="sidebar-footer">
+            <button id="logoutBtn" class="logout-btn"><i class="fas fa-sign-out-alt"></i><span>Déconnexion</span></button>
+        </div>
+    </aside>
+
+    <div class="overlay" id="overlay"></div>
+
+    <main class="main-content">
+        <div class="top-bar">
+            <div class="page-title">
+                <h1>Mes cours</h1>
+                <p id="userGreeting" class="greeting">Bonjour, [Étudiant]</p>
+            </div>
+            <div class="top-bar-actions">
+                <div class="notification-icon" onclick="location.href='notifications.html'">
+                    <i class="fas fa-bell"></i>
+                    <span class="badge" id="topNotifBadge">0</span>
+                </div>
+                <div class="user-info" onclick="location.href='profil.html'">
+                    <i class="fas fa-user-circle"></i>
+                    <span id="userName">Chargement...</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Filtres -->
+        <div class="filters-bar">
+            <button class="filter-btn active" data-filter="all">Tous</button>
+            <button class="filter-btn" data-filter="S1">Semestre 1</button>
+            <button class="filter-btn" data-filter="S2">Semestre 2</button>
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchCours" placeholder="Rechercher un cours...">
+            </div>
+        </div>
+
+        <!-- Liste des cours -->
+        <div id="coursList" class="cours-grid">
+            <div class="loading">
+                <div class="loading-spinner"></div>
+                <p>Chargement des cours...</p>
+            </div>
+        </div>
+    </main>
+
+    <nav class="bottom-nav" id="bottomNav">
+        <a href="dashboard.html" class="bottom-nav-item"><i class="fas fa-home"></i><span>Accueil</span></a>
+        <a href="cours.html" class="bottom-nav-item active"><i class="fas fa-book"></i><span>Cours</span></a>
+        <a href="emploi-du-temps.html" class="bottom-nav-item"><i class="fas fa-calendar"></i><span>EDT</span></a>
+        <a href="notes.html" class="bottom-nav-item"><i class="fas fa-chart-line"></i><span>Notes</span></a>
+        <a href="profil.html" class="bottom-nav-item"><i class="fas fa-user"></i><span>Profil</span></a>
+    </nav>
+
+    <script src="js/api.js"></script>
+    <script src="js/cours.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "id_etudiant": 1,
+        "message": "Nouvelle note : Algorithmique - Devoir 1 (14.5/20)",
+        "type": "note",
+        "lien": "/notes",
+        "lue": false,
+        "date_envoi": "2024-10-18T15:30:00.000Z"
+    },
+    {
+        "id": 2,
+        "id_etudiant": 1,
+        "message": "Rappel : Paiement bibliothèque dû le 15 décembre",
+        "type": "paiement",
+        "lien": "/paiements",
+        "lue": false,
+        "date_envoi": "2024-12-01T09:00:00.000Z"
+    }
+]

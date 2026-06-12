@@ -1,0 +1,28 @@
+[
+    {
+        "id": 1,
+        "matricule": "DB2024001",
+        "nom": "Dupont",
+        "prenom": "Jean",
+        "email": "jean.dupont@donbosco.edu",
+        "mot_de_passe": "$2a$10$N9qo8uLOickgx2ZMRZoMy.Mr/FuMp7R8bY0XHX5X5X5X5X5X5X5X",
+        "filiere": "Informatique",
+        "niveau": "L3",
+        "telephone": "771234567",
+        "date_inscription": "2024-09-01",
+        "derniere_connexion": null
+    },
+    {
+        "id": 2,
+        "matricule": "DB2024002",
+        "nom": "Diallo",
+        "prenom": "Aïssatou",
+        "email": "aissatou.diallo@donbosco.edu",
+        "mot_de_passe": "$2a$10$N9qo8uLOickgx2ZMRZoMy.Mr/FuMp7R8bY0XHX5X5X5X5X5X5X5X",
+        "filiere": "Informatique",
+        "niveau": "L2",
+        "telephone": "772345678",
+        "date_inscription": "2024-09-01",
+        "derniere_connexion": null
+    }
+]
